@@ -15,21 +15,84 @@ The password for the next level is stored in a file called readme located in the
 Bandit Level 1 → Level 2
 
 The password for the next level is stored in a file called - located in the home directory
+![](https://lh5.googleusercontent.com/SoTtdm_koYL2fx3h3GMTrw8W8xlkzT2yYSMky251l6vQrZv9QV85jxQoBXEs6I0lbvoH3GtJuehvG54=w1340-h485)
 ****
+Bandit Level 2 → Level 3
+Level Goal
+
+The password for the next level is stored in a file called spaces in this filename located in the home directory
 ****
+Bandit Level 3 → Level 4
+Level Goal
+
+The password for the next level is stored in a hidden file in the inhere directory.
 ****
+Bandit Level 4 → Level 5
+Level Goal
+
+The password for the next level is stored in the only human-readable file in the inhere directory. Tip: if your terminal is messed up, try the “reset” command.
 ****
+Bandit Level 6 → Level 7
+Level Goal
+
+The password for the next level is stored somewhere on the server and has all of the following properties: - owned by user bandit7 - owned by group bandit6 - 33 bytes in size
 ****
+Bandit Level 7 → Level 8
+Level Goal
+
+The password for the next level is stored in the file data.txt next to the word millionth
 ****
+Bandit Level 8 → Level 9
+Level Goal
+
+The password for the next level is stored in the file data.txt and is the only line of text that occurs only once
 ****
+Bandit Level 9 → Level 10
+Level Goal
+
+The password for the next level is stored in the file data.txt in one of the few human-readable strings, beginning with several ‘=’ characters.
 ****
+Bandit Level 10 → Level 11
+Level Goal
+
+The password for the next level is stored in the file data.txt, which contains base64 encoded data
 ****
+Bandit Level 11 → Level 12
+Level Goal
+
+The password for the next level is stored in the file data.txt, where all lowercase (a-z) and uppercase (A-Z) letters have been rotated by 13 positions
 ****
+Bandit Level 12 → Level 13
+Level Goal
+
+The password for the next level is stored in the file data.txt, which is a hexdump of a file that has been repeatedly compressed. For this level it may be useful to create a directory under /tmp in which you can work using mkdir. For example: mkdir /tmp/myname123. Then copy the datafile using cp, and rename it using mv (read the manpages!)
 ****
+Bandit Level 13 → Level 14
+Level Goal
+
+The password for the next level is stored in /etc/bandit_pass/bandit14 and can only be read by user bandit14. For this level, you don’t get the next password, but you get a private SSH key that can be used to log into the next level. Note: localhost is a hostname that refers to the machine you are working on
 ****
+Bandit Level 14 → Level 15
+Level Goal
+
+The password for the next level can be retrieved by submitting the password of the current level to port 30000 on localhost.
 ****
+Bandit Level 14 → Level 15
+Level Goal
+
+The password for the next level can be retrieved by submitting the password of the current level to port 30000 on localhost.
 ****
+Bandit Level 15 → Level 16
+Level Goal
+
+The password for the next level can be retrieved by submitting the password of the current level to port 30001 on localhost using SSL encryption.
+
+Helpful note: Getting “HEARTBEATING” and “Read R BLOCK”? Use -quiet and read the “CONNECTED COMMANDS” section in the manpage. Next to ‘R’ and ‘Q’, the ‘B’ command also works in this version of that command…
 ****
+Bandit Level 16 → Level 17
+Level Goal
+
+The password for the next level can be retrieved by submitting the password of the current level to a port on localhost in the range 31000 to 32000. First find out which of these ports have a server listening on them. Then find out which of those speak SSL and which don’t. There is only 1 server that will give the next credentials, the others will simply send back to you whatever you send to it.
 ****
 ****
 ****
