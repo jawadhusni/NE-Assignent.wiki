@@ -32,6 +32,11 @@ Level Goal
 
 The password for the next level is stored in the only human-readable file in the inhere directory. Tip: if your terminal is messed up, try the “reset” command.
 ****
+Bandit Level 5 → Level 6
+Level Goal
+
+The password for the next level is stored in a file somewhere under the inhere directory and has all of the following properties: - human-readable - 1033 bytes in size - not executable
+****
 Bandit Level 6 → Level 7
 Level Goal
 
@@ -76,11 +81,7 @@ Bandit Level 14 → Level 15
 Level Goal
 
 The password for the next level can be retrieved by submitting the password of the current level to port 30000 on localhost.
-****
-Bandit Level 14 → Level 15
-Level Goal
 
-The password for the next level can be retrieved by submitting the password of the current level to port 30000 on localhost.
 ****
 Bandit Level 15 → Level 16
 Level Goal
@@ -111,10 +112,26 @@ Level Goal
 
 To gain access to the next level, you should use the setuid binary in the homedirectory. Execute it without arguments to find out how to use it. The password for this level can be found in the usual place (/etc/bandit_pass), after you have used to setuid binary.
 ****
+Bandit Level 20 → Level 21
+Level Goal
+
+There is a setuid binary in the homedirectory that does the following: it makes a connection to localhost on the port you specify as a commandline argument. It then reads a line of text from the connection and compares it to the password in the previous level (bandit20). If the password is correct, it will transmit the password for the next level (bandit21).
+
+NOTE: To beat this level, you need to login twice: once to run the setuid command, and once to start a network daemon to which the setuid will connect.
+
+NOTE 2: Try connecting to your own network daemon to see if it works as you think
+****
 Bandit Level 21 → Level 22
 Level Goal
 
 A program is running automatically at regular intervals from cron, the time-based job scheduler. Look in /etc/cron.d/ for the configuration and see what command is being executed.
+****
+Bandit Level 22 → Level 23
+Level Goal
+
+A program is running automatically at regular intervals from cron, the time-based job scheduler. Look in /etc/cron.d/ for the configuration and see what command is being executed.
+
+NOTE: Looking at shell scripts written by other people is a very useful skill. The script for this level is intentionally made easy to read. If you are having problems understanding what it does, try executing it to see the debug information it prints.
 ****
 Bandit Level 23 → Level 24
 Level Goal
