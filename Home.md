@@ -8,6 +8,5 @@ Level Goal
 
 The password for the next level is stored in a file called readme located in the home directory. Use this password to log into bandit1 using SSH. Whenever you find a password for a level, use SSH to log into that level and continue the game.
 
-file:///home/jawadhusni/Pictures/Screenshot%20from%202015-08-19%2022:24:55.png
-
+![](https://lh4.googleusercontent.com/DZeR4XuAzb5ND-MHEOKIoBIH77JKP6jwi3PXrDhg0mUxqjzhBPhqJsFB9oI0ftB4T8b4MHgJQMX-WDE=w1340-h485)
 
