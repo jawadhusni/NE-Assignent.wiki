@@ -21,49 +21,49 @@ Bandit Level 2 → Level 3
 Level Goal
 
 The password for the next level is stored in a file called spaces in this filename located in the home directory
-![]()
+![](https://lh5.googleusercontent.com/jKitX0XqgQABJBGhIhl7yIdrqzkj6cyqaUnFyy8e4F4SqwXTa8672yLPsWkEf4tqA09gK9Y9PZVUwk0=w1340-h485)
 ****
 Bandit Level 3 → Level 4
 Level Goal
 
 The password for the next level is stored in a hidden file in the inhere directory.
-![]()
+![](https://lh4.googleusercontent.com/GQfF-h02gsKxWUfXN0Bmtn6tFr1uo7MsIZ4LJn_Miha8_XkngpmuRpnNoQj78VX_xn2fyW_g1i1-3wc=w1340-h485)
 ****
 Bandit Level 4 → Level 5
 Level Goal
 
 The password for the next level is stored in the only human-readable file in the inhere directory. Tip: if your terminal is messed up, try the “reset” command.
-![]()
+![]()https://lh6.googleusercontent.com/J_EzcF5N-oXEmG0DzN85X3rpnwXiVPsWp06qRGVLIrJxbeI4rZ9GVwghoutOjqf_jRKUMFQ-w0CS20Q=w1340-h485
 ****
 Bandit Level 5 → Level 6
 Level Goal
 
 The password for the next level is stored in a file somewhere under the inhere directory and has all of the following properties: - human-readable - 1033 bytes in size - not executable
-![]()
+![](https://lh6.googleusercontent.com/N8PAklfgnJPsu7aduYvR1IQ2V86SfOjxUKxmKT7sXI8GKFGCJqODjZoKXgh93iFgBRF1_ypwMcUN8PI=w1340-h485)
 ****
 Bandit Level 6 → Level 7
 Level Goal
 
 The password for the next level is stored somewhere on the server and has all of the following properties: - owned by user bandit7 - owned by group bandit6 - 33 bytes in size
-![]()
+![](https://lh5.googleusercontent.com/GDYmH9-1VO0t2PEKbhL-8BeBvaOjk-INjkVZyDu2rEc4Ux_L24vNuMw_O2zXxpxoMWO_ASwuRipcHyc=w1340-h485)
 ****
 Bandit Level 7 → Level 8
 Level Goal
 
 The password for the next level is stored in the file data.txt next to the word millionth
-![]()
+![](https://lh6.googleusercontent.com/V_64aERBY0WeNKota2_ik4CfIqsU2BmgciWImEbJO1VXtLSjDYkVdiSTTxup4QlQjlRUDdUsDx1gX5g=w1340-h485)
 ****
 Bandit Level 8 → Level 9
 Level Goal
 
 The password for the next level is stored in the file data.txt and is the only line of text that occurs only once
-![]()
+![](https://lh6.googleusercontent.com/RDW1HybFGaz7NXPB3Qw5a5hbKOQpTRTWVANNNYy6iAEl10ypHKlPbLJB5WEwoUQXkV9W4ViGZdQbprA=w1340-h485)
 ****
 Bandit Level 9 → Level 10
 Level Goal
 
 The password for the next level is stored in the file data.txt in one of the few human-readable strings, beginning with several ‘=’ characters.
-![]()
+![](https://lh6.googleusercontent.com/we5Z70quhs8QYt06VKJ6QNOYk3vS7VK0kPcK-l1OQFDuO5JyMjZsBDKkUvSW16X29P78I_kqS0NSk2U=w1340-h485)
 ****
 Bandit Level 10 → Level 11
 Level Goal
